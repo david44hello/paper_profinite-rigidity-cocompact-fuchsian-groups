@@ -1,0 +1,32 @@
+paper_claim	paper_lines	lean_declaration	scope_class	scope_notes
+Theorem 1.1: every cocompact Fuchsian group is profinitely rigid in the absolute sense	25	FuchsianRigidity.thm_1_1	PROVED GIVEN	Given SurfaceGroupRigidity (Corollary 7.1 of the paper, not formalized), SurfaceSubgroup, NielsenRealization and FuchsianRelativeRigidity ([BCR16, Theorem 1.1] for two cocompact Fuchsian groups). The group is given by its standard presentation.
+Corollary 1.2: every hyperbolic triangle group is profinitely rigid in the absolute sense	33-37	FuchsianRigidity.cor_1_2	PROVED GIVEN	Given SurfaceGroupRigidity (Corollary 7.1 of the paper, not formalized), SurfaceSubgroup, NielsenRealization and FuchsianRelativeRigidity ([BCR16, Theorem 1.1] for two cocompact Fuchsian groups).
+Theorem 1.3: every closed orientable 2-orbifold group is profinitely rigid in the absolute sense	41	FuchsianRigidity.thm_1_3	PROVED GIVEN	Given SurfaceGroupRigidity (Corollary 7.1 of the paper, not formalized), SurfaceSubgroup, NielsenRealization and FuchsianRelativeRigidity ([BCR16, Theorem 1.1] for two cocompact Fuchsian groups). Only the case of negative Euler characteristic uses them.
+Theorem 1.3 for Euler characteristic at least 0 (spherical, bad and Euclidean orbifolds)	41, 284-298	FuchsianRigidity.thm_1_3_nonneg	PROVED	No hypothesis beyond the signature.
+Section 1: C(Lambda) = C(Gamma) if and only if the profinite completions are isomorphic [BCR16, Theorem 2.5]	15	FuchsianRigidity.same_finite_quotients_iff	PROVED	For finitely generated groups and isomorphisms of topological groups. The remark on abstract isomorphisms (Nikolov-Segal) is not used and not formalized.
+Theorem 2.1 (single-prime structure theorem)	59-63		not formalized	Part I of the paper.
+Lemma 3.1 (cyclic-cover Fox rank)	87		not formalized	Part I of the paper.
+Lemma 4.1 (opposite Novikov inversion)	110-114		not formalized	Part I of the paper.
+Lemma 5.1 (free product tail splitting)	134		not formalized	Part I of the paper.
+Lemmas 6.1 and 6.2 and Corollary 6.3	170, 180, 188		not formalized	Part I of the paper.
+Corollary 7.1: closed orientable surface groups of genus at least 2 are profinitely rigid in the absolute sense	219		not formalized	Part I of the paper. It is the hypothesis SurfaceGroupRigidity of the theorems that use it.
+Remark 7.2 (comparison with the free-group case)	223		not formalized	Not used elsewhere in the paper.
+Lemma 8.1, proof: the kernel of GL_d(Z) -> GL_d(Z/3) is torsion-free (Minkowski)	233-237	FuchsianRigidity.lemma_8_1_minkowski	PROVED	
+Lemma 8.1, proof: a finite-order class that acts trivially on H_1 mod 3 acts trivially on H_1 over Z	239	FuchsianRigidity.lemma_8_1_integral	PROVED	For every genus.
+Lemma 8.1: a nontrivial finite-order orientation-preserving mapping class acts nontrivially on H_1 mod 3	231	FuchsianRigidity.lemma_8_1	PROVED GIVEN	Given NielsenRealization. The Lean proof uses the first homology and the Euler characteristic of the quotient orbifold in place of the Lefschetz formula.
+Proposition 8.2(1): index, normality, the isomorphism of the finite quotients and of the completions of H and S	247	FuchsianRigidity.prop_8_2_1	PROVED	For every finite-index normal subgroup S of a finitely generated group.
+Proposition 8.2(1): phi induces an isomorphism of short exact sequences	247	FuchsianRigidity.prop_8_2_1_diagram	PROVED	For every finite-index normal subgroup S.
+Proposition 8.2(1): H is isomorphic to S	247, 250	FuchsianRigidity.prop_8_2_1_surface	PROVED GIVEN	Given SurfaceGroupRigidity (Corollary 7.1 of the paper, not formalized).
+Proposition 8.2(2): the faithful action on H_1 mod 3 passes from S to H	252	FuchsianRigidity.prop_8_2_2_mod3	PROVED	That only the elements of S act trivially on H_1(S, Z/3) is a hypothesis of the row; Lemma 8.1 and the trivial centralizer of S give it.
+Proposition 8.2(2): goodness of surface groups on H^2 with coefficients Z/3 [BCR16, Theorem 2.13]	254	FuchsianRigidity.surface_group_good	PROVED	Only degree two with trivial coefficients Z/3, for every genus.
+Proposition 8.2(2): the trivial action on H^2 mod 3 passes from S to H	254	FuchsianRigidity.prop_8_2_2_orientation	PROVED	Two hypotheses of the row: Gamma acts trivially on H^2(S, Z/3), and H is good in degree two. surface_group_good gives the second for surface groups.
+Lemma 8.3: an extension with centerless kernel is determined by its outer action	256	FuchsianRigidity.lemma_8_3	PROVED	
+Lemma 8.3: such an extension is the fiber product of Aut(H) and Q over Out(H)	256-265	FuchsianRigidity.lemma_8_3_fiber	PROVED	
+Section 9, case 2: finite groups are profinitely rigid in the absolute sense	284	FuchsianRigidity.thm_1_3_finite	PROVED	
+Section 9, case 2: spherical and bad orbifold groups are finite	284	FuchsianRigidity.spherical_finite	PROVED	The list of the finite groups (cyclic, dihedral, A_4, S_4, A_5) is not part of the statement.
+Section 9, case 3: the five closed orientable Euclidean 2-orbifolds	285	FuchsianRigidity.euclidean_signatures	PROVED	As a statement about signatures.
+Section 9, case 3: their groups are Z^2 x| C_m with a rotation matrix of finite order	285	FuchsianRigidity.euclidean_groups	PROVED	
+Section 9, case 3: the orders 1, 2, 3, 4, 6 and the traces 2, -2, -1, 0, 1	285, 289	FuchsianRigidity.rotation_orders	PROVED	
+Section 9, case 3: matrices of determinant 1 with the same trace -1, 0 or 1 are conjugate in GL_2(Z)	292	FuchsianRigidity.rotation_conjugate	PROVED	By reduction of binary quadratic forms. The paper uses class number one.
+Section 9, case 3: every extension of C_m by Z^2 in which C_m acts by a rotation matrix of order m > 1 splits	294-298	FuchsianRigidity.euclidean_splitting	PROVED	For the action of a given matrix of finite order and determinant 1, not the identity. Direct proof; the paper uses the cohomology of cyclic groups.
+Section 9, case 3: the five Euclidean groups are profinitely rigid in the absolute sense	287-298	FuchsianRigidity.thm_1_3_euclidean	PROVED	

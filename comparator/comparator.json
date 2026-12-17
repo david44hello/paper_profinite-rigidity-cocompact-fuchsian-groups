@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FuchsianRigidity",
+  "definition_names": [],
+  "theorem_names": [
+    "FuchsianRigidity.same_finite_quotients_iff",
+    "FuchsianRigidity.lemma_8_1_minkowski",
+    "FuchsianRigidity.lemma_8_1_integral",
+    "FuchsianRigidity.lemma_8_1",
+    "FuchsianRigidity.prop_8_2_1",
+    "FuchsianRigidity.prop_8_2_1_diagram",
+    "FuchsianRigidity.prop_8_2_1_surface",
+    "FuchsianRigidity.prop_8_2_2_mod3",
+    "FuchsianRigidity.surface_group_good",
+    "FuchsianRigidity.prop_8_2_2_orientation",
+    "FuchsianRigidity.lemma_8_3",
+    "FuchsianRigidity.lemma_8_3_fiber",
+    "FuchsianRigidity.thm_1_1",
+    "FuchsianRigidity.cor_1_2",
+    "FuchsianRigidity.thm_1_3_finite",
+    "FuchsianRigidity.spherical_finite",
+    "FuchsianRigidity.euclidean_signatures",
+    "FuchsianRigidity.euclidean_groups",
+    "FuchsianRigidity.rotation_orders",
+    "FuchsianRigidity.rotation_conjugate",
+    "FuchsianRigidity.euclidean_splitting",
+    "FuchsianRigidity.thm_1_3_euclidean",
+    "FuchsianRigidity.thm_1_3_nonneg",
+    "FuchsianRigidity.thm_1_3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
