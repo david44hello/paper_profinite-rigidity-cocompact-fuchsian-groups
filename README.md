@@ -1,20 +1,23 @@
 # Finite Quotients Determine Every Cocompact Fuchsian Group
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v1` (December 17, 2026)
+**Release:** `v2` (December 18, 2026)  
+**Preprint:** [Zenodo (`v2`): 10.5281/zenodo.25388311](https://doi.org/10.5281/zenodo.25388311) · [Zenodo (`v1`): 10.5281/zenodo.25338564](https://doi.org/10.5281/zenodo.25338564) · [latest version: 10.5281/zenodo.25338563](https://doi.org/10.5281/zenodo.25338563)  
+**Lean 4 formalization (`v2`):** https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v2/lean
 
-This repository contains the frozen manuscript ([`paper/profinite_rigidity_cocompact_fuchsian_groups_v1.pdf`](paper/profinite_rigidity_cocompact_fuchsian_groups_v1.pdf), `v1`), public LaTeX source ([`paper/profinite_rigidity_cocompact_fuchsian_groups.tex`](paper/profinite_rigidity_cocompact_fuchsian_groups.tex)), and Lean 4 formalization companion (`lean/` and `comparator/`) for *Finite Quotients Determine Every Cocompact Fuchsian Group*.
+This repository contains the frozen manuscript ([`paper/profinite_rigidity_cocompact_fuchsian_groups_v2.pdf`](paper/profinite_rigidity_cocompact_fuchsian_groups_v2.pdf), `v2`; `v1` preserved alongside), public LaTeX source ([`paper/profinite_rigidity_cocompact_fuchsian_groups.tex`](paper/profinite_rigidity_cocompact_fuchsian_groups.tex)), and Lean 4 formalization companion (`lean/` and `comparator/`) for *Finite Quotients Determine Every Cocompact Fuchsian Group*.
 
 ## Summary
 
-We prove that every cocompact Fuchsian group `Γ ⊂ PSL(2, ℝ)` is determined by its finite quotients: if a finitely generated, residually finite group `Λ` has the same finite quotients as `Γ`, then `Λ ≅ Γ`. In particular, every hyperbolic triangle group `Δ(p, q, r)`, arithmetic or not, is profinitely rigid in this absolute sense. For groups with torsion this was previously known, to our knowledge, only for fourteen arithmetic triangle groups, by work of Bridson, McReynolds, Reid and Spitler; Bridson, Conder and Reid had proved rigidity relative to lattices in connected Lie groups. The torsion-free case, that of surface groups, is also treated in a companion paper. We prove the same conclusion for the fundamental group of every closed orientable `2`-orbifold, whether spherical, Euclidean, hyperbolic or bad. The proof has two parts. The first proves the case of closed orientable surface groups of genus at least two, through a structure theorem at a single prime. The second carries rigidity across finite extensions. A normal surface subgroup of finite index in `Γ` yields one in `Λ` with the same finite quotient `Q`. Homology and cohomology with `ℤ/3ℤ` coefficients show that `Q` acts faithfully by orientation-preserving mapping classes, and Kerckhoff's Nielsen realization theorem then identifies `Λ` with a cocompact Fuchsian group. The deduction of the main results from surface-group rigidity and the other stated inputs is verified in Lean.
+We prove that every cocompact Fuchsian group `Γ ⊂ PSL(2, ℝ)` is determined by its finite quotients: if a finitely generated, residually finite group `Λ` has the same finite quotients as `Γ`, then `Λ ≅ Γ`. In particular, every hyperbolic triangle group `Δ(p, q, r)`, arithmetic or not, is profinitely rigid in this absolute sense. For groups with torsion this was previously known, to our knowledge, only for fourteen arithmetic triangle groups, by work of Bridson, McReynolds, Reid and Spitler; Bridson, Conder and Reid had proved rigidity relative to lattices in connected Lie groups. The torsion-free case, that of surface groups, is also treated in a companion paper. We prove the same conclusion for the fundamental group of every closed orientable `2`-orbifold, whether spherical, Euclidean, hyperbolic or bad. The proof has two parts. The first proves the case of closed orientable surface groups of genus at least two, through a structure theorem at a single prime. The second carries rigidity across finite extensions. A normal surface subgroup of finite index in `Γ` yields one in `Λ` with the same finite quotient `Q`. Homology and cohomology with `ℤ/3ℤ` coefficients show that `Q` acts faithfully by orientation-preserving mapping classes, and Kerckhoff's Nielsen realization theorem then identifies `Λ` with a cocompact Fuchsian group. To the extent permitted by Mathlib, the main results are verified in Lean.
 
 ## Repository Contents
 
 | Path | Description |
 | --- | --- |
-| `paper/profinite_rigidity_cocompact_fuchsian_groups_v1.pdf` | Frozen `v1` manuscript PDF (15 pages) |
-| `paper/profinite_rigidity_cocompact_fuchsian_groups.tex` | Public LaTeX source for `v1` |
+| `paper/profinite_rigidity_cocompact_fuchsian_groups_v2.pdf` | Frozen `v2` manuscript PDF (15 pages) |
+| `paper/profinite_rigidity_cocompact_fuchsian_groups_v1.pdf` | Frozen `v1` manuscript PDF (15 pages, preserved) |
+| `paper/profinite_rigidity_cocompact_fuchsian_groups.tex` | Public LaTeX source for `v2` |
 | `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`24` mapped declarations across `21` `.lean` files, `0` custom axioms, `0` cited axioms) |
 | `comparator/` | Sandboxed `lake comparator` challenge file (`Challenge.lean`), configuration (`comparator.json`), and verification guide (`nanoda 0.4.32`) |
 | `SHA256SUMS` | SHA-256 checksums for the manuscript, source, repository metadata, and frozen statement digest |
