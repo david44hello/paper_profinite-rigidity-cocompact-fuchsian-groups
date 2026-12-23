@@ -26,24 +26,31 @@
 \subjclass[2020]{Primary 20E18; Secondary 20E26, 20H10, 57K20}
 \keywords{profinite rigidity, profinite completions, Fuchsian groups, triangle groups, surface groups, 2-orbifolds, Nielsen realization, mapping class groups}
 
+\usepackage{xurl}
+\usepackage{enumitem}
+\dimen\footins=9.2in
 \begin{document}
 
 \maketitle
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize $\vphantom{1}$First version: December 17, 2026.\footnotemark[1]\quad This version: December 18, 2026.
+\footnotesize \href{https://doi.org/10.5281/zenodo.25388311}{December 17, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/WBJJU.EGYGK}{mathpreprints.org/WBJJU.EGYGK}
 \end{center}
 \vspace{0.5\baselineskip}
 
 \begin{abstract}
-We prove that every cocompact Fuchsian group \(\Gamma \subset \mathrm{PSL}(2,\mathbb{R})\) is determined by its finite quotients: if a finitely generated, residually finite group \(\Lambda\) has the same finite quotients as \(\Gamma\), then \(\Lambda \cong \Gamma\). In particular, every hyperbolic triangle group \(\Delta(p,q,r)\), arithmetic or not, is profinitely rigid in this absolute sense. For groups with torsion this was previously known, to our knowledge, only for fourteen arithmetic triangle groups, by work of Bridson, McReynolds, Reid and Spitler; Bridson, Conder and Reid had proved rigidity relative to lattices in connected Lie groups. The torsion-free case, that of surface groups, is also treated in a companion paper. We prove the same conclusion for the fundamental group of every closed orientable \(2\)-orbifold, whether spherical, Euclidean, hyperbolic or bad. The proof has two parts. The first proves the case of closed orientable surface groups of genus at least two, through a structure theorem at a single prime. The second carries rigidity across finite extensions. A normal surface subgroup of finite index in \(\Gamma\) yields one in \(\Lambda\) with the same finite quotient \(Q\). Homology and cohomology with \(\mathbb{Z}/3\mathbb{Z}\) coefficients show that \(Q\) acts faithfully by orientation-preserving mapping classes, and Kerckhoff's Nielsen realization theorem then identifies \(\Lambda\) with a cocompact Fuchsian group. To the extent permitted by Mathlib, the main results are verified in Lean.\footnotemark[2]
+We prove that every cocompact Fuchsian group \(\Gamma \subset \mathrm{PSL}(2,\mathbb{R})\) is determined by its finite quotients: if a finitely generated, residually finite group \(\Lambda\) has the same finite quotients as \(\Gamma\), then \(\Lambda \cong \Gamma\). In particular, every hyperbolic triangle group \(\Delta(p,q,r)\), arithmetic or not, is profinitely rigid in this absolute sense. For groups with torsion this was previously known, to our knowledge, only for fourteen arithmetic triangle groups, by work of Bridson, McReynolds, Reid and Spitler; Bridson, Conder and Reid had proved rigidity relative to lattices in connected Lie groups. The torsion-free case, that of surface groups, is also treated in a companion paper. We prove the same conclusion for the fundamental group of every closed orientable \(2\)-orbifold, whether spherical, Euclidean, hyperbolic or bad. The proof has two parts. The first proves the case of closed orientable surface groups of genus at least two, through a structure theorem at a single prime. The second carries rigidity across finite extensions. A normal surface subgroup of finite index in \(\Gamma\) yields one in \(\Lambda\) with the same finite quotient \(Q\). Homology and cohomology with \(\mathbb{Z}/3\mathbb{Z}\) coefficients show that \(Q\) acts faithfully by orientation-preserving mapping classes, and Kerckhoff's Nielsen realization theorem then identifies \(\Lambda\) with a cocompact Fuchsian group.\footnotemark[2]
 \end{abstract}
-\footnotetext[1]{Public chronology (all times UTC):
-\chronitem{\textbf{2026-12-17, 21:46 UTC --- v1 (Zenodo / DataCite DOI, first public release):} Registered \href{https://doi.org/10.5281/zenodo.25338564}{doi:10.5281/zenodo.25338564} (latest version at \href{https://doi.org/10.5281/zenodo.25338563}{doi:10.5281/zenodo.25338563}).}
-\chronitem{\textbf{2026-12-17, 22:46 UTC --- v1 (GitHub):} PDF, \LaTeX{} source and Lean~4 formalization posted on \href{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v1}{GitHub} (tag v1).}
-\chronitem{\textbf{2026-12-18, 16:13 UTC --- v2 (Zenodo / DataCite DOI; GitHub tag v2):} Registered \href{https://doi.org/10.5281/zenodo.25388311}{doi:10.5281/zenodo.25388311} with a revised statement of the Lean verification and revised acknowledgments; the mathematics is unchanged.}}
-\footnotetext[2]{To the extent permitted by Mathlib, the main results are verified in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: \url{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v2/lean}). Details: Sections 8 and 9 are verified. Theorem 1.3 for nonnegative orbifold Euler characteristic is proved there with no assumption. Theorem 1.1, Corollary 1.2 and the rest of Theorem 1.3 are derived from Corollary 7.1 and from three known inputs, all taken as explicit hypotheses: the existence of a normal surface subgroup with its geometry, Nielsen realization with its lifted orbifold extension and Riemann--Hurwitz, and the theorem of Bridson--Conder--Reid for cocompact Fuchsian groups. Mathlib does not provide these inputs, nor the \(L^2\)-Betti numbers, the Linnell division ring and L\"uck's approximation theorem used to prove Corollary 7.1 in Sections 2--7.}
+{\renewcommand{\footnotesize}{\fontsize{5.4}{6.0}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/main/timestamps}{timestamp proofs} on GitHub):
+\leftmargini=2\labelsep\begin{itemize}[topsep=1pt,itemsep=0pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-17, 21:46 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25338564}{doi:10.5281/zenodo.25338564} (latest \href{https://doi.org/10.5281/zenodo.25338563}{25338563}) $\cdot$ \href{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v1}{GitHub v1} $\cdot$ \href{https://hexagonmath.org/2612.04106}{Hexagon 2612.04106}
+\item \textbf{2026-12-18, 16:13 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25388311}{doi:10.5281/zenodo.25388311} $\cdot$ \href{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v2}{GitHub v2}
+\item \textbf{2026-12-23, 12:40 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25566237}{doi:10.5281/zenodo.25566237} $\cdot$ \href{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v3}{GitHub v3}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_profinite-rigidity-cocompact-fuchsian-groups/tree/v2/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 19 of 24 checked statements are proved unconditionally (the profinite-completion equivalence of~Section~1, Minkowski's theorem and the integral homology step of~Lemma~8.1, five~Proposition~8.2 pullback, diagram, mod-3 transfer, goodness, and orientation steps, both uniqueness and fiber-product parts of~Lemma~8.3, and all nine~Section~9 statements proving~Theorem~1.3 for nonnegative orbifold Euler characteristic), and 5 (Lemma~8.1, Proposition~8.2 part~1 surface-subgroup isomorphism, Theorem~1.1, Corollary~1.2, and~Theorem~1.3 for all signatures) are proved from unformalized inputs (Nielsen realization of Kerckhoff 1983 with Dehn--Nielsen--Baer, lifted orbifold extension, and the Riemann--Hurwitz identity for~Lemma~8.1, Corollary~7.1 of this paper for~Proposition~8.2 part~1, and those two together with Selberg's normal surface subgroup of~Proposition~8.2 with trivial centralizer and trivial mod-3 degree-two cohomology action and relative Fuchsian rigidity of Bridson--Conder--Reid 2016 for~Theorem~1.1, Corollary~1.2, and~Theorem~1.3), passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Part~I including~Sections~2--7, Theorem~2.1, Corollary~7.1, the Betti-number, division-ring, and approximation arguments, and the geometric identification of closed orientable 2-orbifold presentations are not formalized as stated.}
+}
 \setcounter{footnote}{2}
 
 \section{\texorpdfstring{Introduction and Main Results}{Introduction and Main Results}}
@@ -410,7 +417,7 @@ H^2(C_m, M) = M^{C_m} / N_{C_m}(M) = 0.
 Therefore every extension \(1 \to \mathbb{Z}^2 \to \Lambda \to C_m \to 1\) with action \(A_m\) splits and is unique up to isomorphism of extensions, giving \(\Lambda \cong \mathbb{Z}^2 \rtimes_{\rho_m} C_m = \Gamma_m\). This completes the proof of Theorem 1.3.
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 \begin{thebibliography}{BMRS21}
 
